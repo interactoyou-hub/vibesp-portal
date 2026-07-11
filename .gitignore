@@ -1,54 +1,75 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Build artifacts
+.next/
+out/
+dist/
+build/
 
-# dependencies
-node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
 
-# testing
-/coverage
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
-.DS_Store
-*.pem
-
-# debug
+# Logs
+*.log
+dev.log
+server.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.pnpm-debug.log*
+bun-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+.zscripts/
 
-# vercel
+# Coverage
+coverage/
+*.lcov
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.turbo/
+.eslintcache
+
+# Vercel
 .vercel
 
+# Agent browser
+agent-browser/
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
-local-*
-.claude
-.z-ai-config
-*.log
-dev.log
-dev.out.log
-test
-prompt
+# Database
+db/*.db
+db/*.db-journal
 
-server.log
-# Skills directory
-/skills/
+# Project-specific
+worklog.md
+download/
+upload/
+skills/
+examples/
+mini-services/
+scripts/cat_data/
+scripts/products_by_cat/
+scripts/*.json
+scripts/*.png
