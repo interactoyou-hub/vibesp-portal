@@ -8,6 +8,7 @@ import { ProductShowcase } from "@/components/portal/product-showcase";
 import { Testimonials } from "@/components/portal/testimonials";
 import { CTASection } from "@/components/portal/cta-section";
 import { Footer } from "@/components/portal/footer";
+import { DownloadBanner } from "@/components/portal/download-banner";
 import { products, categories, categoryLabels } from "@/data/products";
 import { blogPosts } from "@/data/blog-posts";
 
@@ -140,6 +141,7 @@ export default function Home() {
       />
       <Header />
       <main className="flex-1">
+        <DownloadBanner />
         <Hero />
         <TrustBar />
         <CategoryGrid
